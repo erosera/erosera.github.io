@@ -29,5 +29,13 @@
       <guid>https://erosera.github.io/posts/pirmas/</guid>
       <description>&lt;p&gt;Sveiki, tai yra pirmas įrašas.&lt;/p&gt;</description>
     </item>
+    <item>
+      <title>Apie mane</title>
+      <link>https://erosera.github.io/apie/</link>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 +0200</pubDate>
+      <guid>https://erosera.github.io/apie/</guid>
+      <description>&lt;p&gt;Esu Sofija Ercmonaitė, VILNIUS TECH studentė, grupė ISit-23.
+Šis tinklalapis sukurtas su Hugo ir talpinamas GitHub Pages.&lt;/p&gt;</description>
+    </item>
   </channel>
 </rss>
